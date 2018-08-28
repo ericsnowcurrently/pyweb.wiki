@@ -13,6 +13,7 @@ name | approach | tool | target | ship | stdlib | maturity
 [micropython + emscripten](https://github.com/micropython/micropython/issues/3313) | interp | .wasm | .py | .py | ??? | ???
 [micropython + unicorn](https://micropython.org/unicorn/) | interp | ??? | .py | .py | ??? | ???
 [RapydScript](https://github.com/atsepkov/RapydScript) | Python-like | ??? | .js | .js | ??? | ???
+[PScript](https://github.com/flexxui/pscript) / [Flexx](https://github.com/flexxui/flexx) | transpile | .js? | ??? | ??? | ??? | ???
 
 Inactive Projects:
 
@@ -76,6 +77,13 @@ https://micropython.org/unicorn/
 #### RapydScript
 
 https://github.com/atsepkov/RapydScript
+
+...
+
+#### PScript / Flexx
+
+https://github.com/flexxui/pscript
+https://github.com/flexxui/flexx
 
 ...
 
