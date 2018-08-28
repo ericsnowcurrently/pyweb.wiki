@@ -1,5 +1,7 @@
 ## Summary
 
+Also see: https://github.com/flexxui/flexx/wiki/PyScript-vs-X
+
 Active Projects:
 
 name | approach | tool | target | ship | stdlib | maturity
