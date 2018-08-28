@@ -11,6 +11,8 @@ The following solutions are discussed in more detail below.
 1. Platform Emulation
 1. Interact With a Python "Server" Over a Socket/stdio
 
+The easiest would probably be interacting with Python over the network/stdio.  However, it's probably the least efficient.
+
 The following "possible" solutions are not options for a variety of reasons, including cross-compatibility issues.
 
 * Ship native CPython
