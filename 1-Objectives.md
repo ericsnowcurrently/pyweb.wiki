@@ -10,6 +10,8 @@ secondary:
 
 * access browser API from Python
 
+target platform:  [v8 Javascript engine](https://github.com/v8/v8/wiki)
+
 ### Python via JS Engine
 
 \<TBD>
